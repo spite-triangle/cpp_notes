@@ -135,8 +135,6 @@ scrape_configs:
 
 通过 `http://127.0.0.1:9090/` 便能进入自带 UI 界面
 
-![alt](../../image/distributeCluster/prometheus_simple_ui.png)
-<!-- WARNING: resource not found: ../../image/distributeCluster/prometheus_simple_ui.png -->
 
 ## 数据存储
 
@@ -158,10 +156,6 @@ node_cpu_seconds_total{cpu="1", instance="172.29.225.58:9100", job="node exporte
 
 ## PromQL
 
-
-
-![alt](../../image/distributeCluster/prometheus_promQL.png)
-<!-- WARNING: resource not found: ../../image/distributeCluster/prometheus_promQL.png -->
 
 - **瞬时时间表达式** : 查询当前时间点下的 `metric` 数据
 
@@ -242,8 +236,6 @@ push_to_gateway(
 )
 ```
 
-![alt](../../image/distributeCluster/prometheus_python.png)
-<!-- WARNING: resource not found: ../../image/distributeCluster/prometheus_python.png -->
 
 ### 查询指标
 

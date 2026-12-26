@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>提示词工程 on Hugo Narrow</title>
+		<link>https://spite-triangle.github.io/cpp_notes/tags/%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%B7%A5%E7%A8%8B/</link>
+		<description>Recent content in 提示词工程 on Hugo Narrow</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 17 Oct 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://spite-triangle.github.io/cpp_notes/tags/%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%B7%A5%E7%A8%8B/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>提示词工程</title>
+				<link>https://spite-triangle.github.io/cpp_notes/posts/software/prompt/</link>
+				<pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://spite-triangle.github.io/cpp_notes/posts/software/prompt/</guid>
+				<description>&lt;h1 id=&#34;概念&#34;&gt;概念&lt;a href=&#34;#%e6%a6%82%e5%bf%b5&#34; class=&#34;heading-anchor&#34; aria-label=&#34;Link to this section&#34;&gt;&lt;svg class=&#34;h-4 w-4&#34; aria-hidden=&#34;true&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;g fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;2&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34;/&gt;&lt;/g&gt;&lt;/svg&gt;&lt;/a&gt;&lt;/h1&gt;&lt;ul&gt;&#xA;&lt;li&gt;提示词 &lt;code&gt;Prompt&lt;/code&gt; ：用于引导模型生成特定类型响应的输入文本。&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;System Prompt&lt;/code&gt;：系统提示词&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;AGENT.md&lt;/code&gt; : 项目级的提示词文件，包含项目的特定信息和指令。&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;SKILLS&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;USER PROMPT&lt;/code&gt;: 用户输入的内容&lt;/li&gt;&#xA;&lt;li&gt;工具调用和&lt;code&gt;SKILLs&lt;/code&gt;返回的结果&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;上下文 &lt;code&gt;Context&lt;/code&gt;：agent 将所有提示词汇总后，真正输入给模型的完整文本&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;指令明确&#34;&gt;指令明确&lt;a href=&#34;#%e6%8c%87%e4%bb%a4%e6%98%8e%e7%a1%ae&#34; class=&#34;heading-anchor&#34; aria-label=&#34;Link to this section&#34;&gt;&lt;svg class=&#34;h-4 w-4&#34; aria-hidden=&#34;true&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;g fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;2&#34;&gt;&lt;path d=&#34;M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71&#34;/&gt;&lt;path d=&#34;M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71&#34;/&gt;&lt;/g&gt;&lt;/svg&gt;&lt;/a&gt;&lt;/h1&gt;&lt;p&gt;在生成式软件工程中的 &lt;code&gt;Intent&lt;/code&gt; 与 &lt;code&gt;Spec&lt;/code&gt; 都会以 &lt;code&gt;Context&lt;/code&gt; 提供给模型，要减少 &lt;code&gt;gap&lt;/code&gt; ，就是需要写一个好的上下文&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
